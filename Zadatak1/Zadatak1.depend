@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1779977975 source:c:\users\student\desktop\zadatak1\main.cpp
+	<iostream>
+	<vector>
+	<algorithm>
+
